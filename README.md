@@ -1,18 +1,51 @@
-## Hi there 👋, Myself Kaustav Mondal
+<h1 align="center">Hi 👋, I'm Kaustav Mondal</h1>
 
-<div class="section">
-    <h2>About Me</h2>
-    <p>
-        I am a Computer Science and Engineering (AI/ML) student at CodingGita,
-        Swaminarayan University, passionate about Artificial Intelligence,
-        Machine Learning, Cybersecurity, and Software Development.
-        I enjoy learning new technologies, solving programming problems,
-        and building real-world projects that enhance my technical skills.
-        My goal is to become a skilled AI & Software Engineer while
-        continuously contributing to open-source projects and expanding my knowledge.
-    </p>
-</div>
+<h3 align="center">
+B.Tech CSE (AI/ML) Student at CodingGita, Swaminarayan University
+</h3>
 
+---
+
+## 👨‍💻 About Me
+
+- 🎓 First-year **B.Tech Computer Science & Engineering (AI/ML)** student at **CodingGita, Swaminarayan University**
+- 🤖 Passionate about **Artificial Intelligence** and **Machine Learning**
+- 🔒 Interested in **Cybersecurity** and **Software Development**
+- 🌱 Currently learning **Python, C++, Data Structures & Algorithms, Git & GitHub**
+- 🚀 Building projects to improve my programming and problem-solving skills
+- 💡 Always eager to learn new technologies and contribute to open-source projects
+
+---
+
+## 🛠️ Tech Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,html,css,js,git,github,vscode" />
+</p>
+
+---
+
+## 🎯 Interests
+
+- 🤖 Artificial Intelligence
+- 🧠 Machine Learning
+- 🔒 Cybersecurity
+- 💻 Software Development
+- 🌐 Open Source
+
+---
+
+## 📫 Connect with Me
+
+- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn: Add your LinkedIn profile here
+- Email: your-email@example.com
+
+---
+
+<p align="center">
+✨ <b>"Learning, Building, and Growing Every Day."</b> ✨
+</p>
 <!--
 **kaustav-mondal-cg/Kaustav-Mondal-cg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
