@@ -38,8 +38,8 @@ B.Tech CSE (AI/ML) Student at CodingGita, Swaminarayan University
 ## 📫 Connect with Me
 
 - GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: Add your LinkedIn profile here
-- Email: your-email@example.com
+- LinkedIn: (https://www.linkedin.com/in/kaustav-mondal-3b3518418)
+- Email: kaustav.mondal.cg@gmail.com
 
 ---
 
