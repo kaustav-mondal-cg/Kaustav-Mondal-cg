@@ -91,9 +91,11 @@ I'm passionate about technology, programming, and understanding how software wor
 
 <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=kaustav-mondal-cg&theme=tokyonight&hide_border=true" />
 
+<br/><br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaustav-mondal-cg/Kaustav-Mondal-cg/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/kaustav-mondal-cg/Kaustav-Mondal-cg/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/kaustav-mondal-cg/Kaustav-Mondal-cg/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
